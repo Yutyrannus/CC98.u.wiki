@@ -1,4 +1,11 @@
 # CC98.u
+## 更新
+2016/5/15：更新v0.1.1-Beta
+- 修复了无法查看新帖的BUG（仍需等十秒左右）
+- 主题选择界面修改
+- 其他细节改动
+
+（预告一下，下个版本会加入聊天功能）
 ## 简介
 - CC98.u是一个第三方的CC98客户端，基于Ionic框架，界面设计参考了Material Design，目前在Beta测试中，提供Android版和UWP版。
 - 该应用是web app，跨平台但性能比原生应用差，**在性能较差的手机上可能卡顿比较严重**
@@ -11,15 +18,15 @@
 ![展示gif](http://139.129.28.8/imgres/4.gif)
 
 ## 下载安装
-目前版本为v0.1.0-Beta版，提供Android和UWP版，安装包大小特意精简过，不到2MB，下载地址：
+目前版本为Beta版，提供Android和UWP版，安装包大小特意精简过，不到2MB，下载地址：
 - 百度云盘：http://pan.baidu.com/s/1hsNMrIk 密码: 7m7z
 - GitHub releases：https://github.com/Yutyrannus/CC98.u/releases
-
 ### UWP安装方法
 UWP版未在windows应用商店上线，所以安装的话，要先打开开发者模式
 - 解压zip包
  - 对于win10：在设置-更新与安全-针对开发人员中打开开发人员模式，右键后缀为ps1的文件，使用PowerShell运行，出现提示都选yes
  - 对于WinPhone10： 在设置中打开开发人员模式，直接打开后缀为appx的文件安装
+
 
 ## 操作
 - 右滑或者点击右上角的菜单按钮可以可以打开菜单
