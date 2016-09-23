@@ -14,6 +14,7 @@
 - 本app通过**web api**与98后端交互，api地址：http://api.cc98.org/
 - 本项目GitHub地址： https://github.com/Yutyrannus/CC98.u
 - 联系邮箱： geek418@gmail.com
+
 ### 界面展示：（以win10上的UWP版为例）
 ![展示gif](http://139.129.28.8/imgres/4.gif)
 
@@ -92,4 +93,4 @@ UWP版未在windows应用商店上线，所以安装的话，要先打开开发�
 ## 结语
 这个项目是webapp，和写网页一样，用AngularJS写的，开发了两个多月吧，最近98更新了markdown，老客户端支持不好，我就早点发布了。
 
-Beta版肯定有很多不完善的地方，而且本人不是计算机系的学生，在这之前也没写过大型应用，难免有很多不足之处。欢迎大家来测试使用，也希望大家多提建议，也欢迎来GitHub上Fork。
+Beta版肯定有很多不完善的地方，本人在这之前也没写过大型应用，难免有很多不足之处。欢迎大家来测试使用，也希望大家多提建议，也欢迎来GitHub上Fork。
