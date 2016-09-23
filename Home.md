@@ -15,13 +15,16 @@
 - 联系邮箱： geek418@gmail.com
 
 ### 界面展示：（以win10上的UWP版为例）
+[gif图显示不出来的点这里查看](http://139.129.28.8/imgres/4.gif)
+
 ![展示gif](http://139.129.28.8/imgres/4.gif)
-[上图显示不出来的点这里查看](http://139.129.28.8/imgres/4.gif)
+
 
 ## 下载安装
 目前版本为Beta版，提供Android和UWP版，安装包大小特意精简过，不到2MB，下载地址：
 - 百度云盘：http://pan.baidu.com/s/1hsNMrIk 密码: 7m7z
 - GitHub releases：https://github.com/Yutyrannus/CC98.u/releases
+
 ### UWP安装方法
 UWP版未在windows应用商店上线，所以安装的话，要先打开开发者模式
 - 解压zip包
